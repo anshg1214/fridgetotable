@@ -29,7 +29,7 @@
     "redis-lru": "^0.6.0",
     "sequelize": "^6.29.0",
     "sequelize-cockroachdb": "^6.0.3",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "repository": {
     "type": "git",
